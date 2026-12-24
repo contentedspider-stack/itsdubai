@@ -9,7 +9,7 @@ CHANGES = [
     ('0.4.3', 'The bell, Home and App Switcher buttons now work while Notifications is open.'),
     ('0.4.2', 'Works on iOS 15.'),
 ]
-TESTED = ['iOS 15.1.1', 'iOS 16.0.3', 'iOS 16.4.1', 'iOS 17.7', 'iOS 18.6.2']
+TESTED = ['iOS 15.1.1', 'iOS 16.0.3', 'iOS 16.4.1', 'iOS 17.7', 'iOS 18.6.2', 'iOS 26.0.1']
 ABOUT = ('Crescent puts your shortcuts on an arc you can reach with one thumb.\n\n'
          'Drag in from the right edge, a bit above the bottom. Slide onto a button and let go, or let go early and tap one.\n\n'
          'Pick your buttons in **Settings > Crescent**: Control Center, Notifications, Home, App Switcher, Lock, Screenshot, Flashlight, '
