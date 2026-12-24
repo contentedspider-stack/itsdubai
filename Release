@@ -1,0 +1,19 @@
+Origin: itsdubai
+Label: itsdubai
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Jailbreak tweaks by itsdubai. Home of Crescent.
+Date: Thu, 24 Dec 2026 21:09:47 UTC
+MD5Sum:
+ ee2db81886b67f9a141d80c09d395637 805 Packages
+ 275cdaf79476272884e1ec693092dfc1 472 Packages.gz
+ fd4f7387059f3d726540a99230bcc38a 538 Packages.bz2
+ 25b54a2f958ca8eecce3f89cc0ad000a 540 Packages.xz
+SHA256:
+ 45ea7a8c3d282145c791d3ea51e4cd1fb5896a8a049b4b5c1bbff3cbbaca4e30 805 Packages
+ 9507ddd6bb4c102a24fb69eebad497d62396ba1d6f2a57a13e7912c7bc058507 472 Packages.gz
+ 4bc6cfe9c760a890432b7d89719e88da431d2bbc3acf75d95b4d12c3004847f3 538 Packages.bz2
+ db969170bd463e122f53c77a255bbe9e8f892d1303ad868d78b9f39f23f438a8 540 Packages.xz

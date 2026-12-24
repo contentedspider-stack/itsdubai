@@ -1,0 +1,18 @@
+Package: com.crescentpane.crescent
+Name: Crescent
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Description: One-handed arc of shortcuts, opened by dragging diagonally out of a screen corner.
+Maintainer: itsdubai
+Author: itsdubai
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Installed-Size: 456
+Filename: debs/com.crescentpane.crescent_0.4.3_iphoneos-arm64.deb
+Size: 43548
+MD5sum: de86f37ea57c379a6078fbe3b5947f48
+SHA1: 85ac722a967bb2d129085bd0356cb3f44fcd7653
+SHA256: 60dfd5af6b7e8148652e96a318c0692fd962324016b8200002e7442a79d11301
+Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
+Depiction: https://contentedspider-stack.github.io/itsdubai/
+SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/com.crescentpane.crescent.json
