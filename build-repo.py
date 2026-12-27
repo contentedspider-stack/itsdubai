@@ -23,19 +23,22 @@ PKGS = {
     },
     'dev.px86.encore-lite': {
         'changes': [
+            ('fix6', 'For iOS 16 only. These apps open now: Costco, Target, ScreenKit, Doximity, EXPOSR, Creators and Curri Driver. Apps get ready faster after an update. '
+                     'Export Logs also takes the crash reports of apps you deleted.'),
             ('setup11', 'Left out a Reddit tweak that changed your Reddit account.'),
             ('setup10', 'Added tested tweaks for YouTube Music, TikTok and X.'),
             ('setup9', 'First all-in-one build: setup, nine tested tweaks, and the Reynard helper for Claude pages.'),
         ],
-        'tested': ['iOS 16.4.1', 'iOS 17.7'],
+        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.4.1', 'iOS 16.5'],
         'about': ('Get and run apps that need a newer iOS, right on the iPhone. No Mac needed.\n\n'
                   'Open **Encore Lite** on the Home Screen and follow it: one free app from the App Store, your Apple account, then search for the app you want. '
                   'Encore Lite downloads it, makes it fit this iOS, and opens it.\n\n'
                   'Not every app works. When the newest version will not open, Encore Lite asks whether to look for an older one that does. '
                   'Some apps can come with a tested, ad-hiding tweak.\n\n'
                   'Modified build of px86\u2019s Encore Lite (GPL-3.0). The Reynard helper installs with it, so Claude\u2019s pages open on older iOS.'),
-        'known': 'Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.',
-        'needs': 'A rootless jailbreak on iOS 16, 17 or 18.',
+        'known': ('Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\n'
+                  'This version is for iOS 16. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later.'),
+        'needs': 'A rootless jailbreak on iOS 16. For iOS 17 and 18: version setup12.',
     },
 }
 

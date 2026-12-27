@@ -6,14 +6,14 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Jailbreak tweaks by itsdubai. Home of Crescent and Encore Lite.
-Date: Sun, 27 Dec 2026 03:21:32 UTC
+Date: Sun, 27 Dec 2026 20:28:17 UTC
 MD5Sum:
- be59441cd62157fc86f397ba0219ab55 2998 Packages
- e0f46e7e4132b7b588b60cff4a511d61 1338 Packages.gz
- 9ee8e275a5e61d16b60bcc793323c3e8 1459 Packages.bz2
- 85fcd85df706400d94c2911fed10f43c 1412 Packages.xz
+ 871a9f029d5bf1ebd3be4eac36ccc8ac 4494 Packages
+ eecf684c421a08a0bc2df775e36adc7c 1475 Packages.gz
+ c68e597384724499783636a9d819a035 1757 Packages.bz2
+ 79411cd17ff70e7c95df83e727a0c02f 1528 Packages.xz
 SHA256:
- c8c733e93a85808ee3a3e1850d548c1f9baa0a61472bb600f35e7040b559e2a4 2998 Packages
- 94e76f5caeb9642362068e256bc2626177802a295454318cc8256bf76e8f0400 1338 Packages.gz
- ec820d7e16bef0d18d2e441460b1c77767c6f750b30ede68e0e3255666cbafef 1459 Packages.bz2
- cdee14028345c7b0515a6be89b41cacd05544579e02e8eee97b23db8df2f0d71 1412 Packages.xz
+ 3f19b0ccae19067a15c15aceabc320e0ef134007e724971317f8d07139ab4c4f 4494 Packages
+ b2c3fb9280c7b43c9123e8688130f9ff0c4136b61cd92a222a83f89d65d9dfc3 1475 Packages.gz
+ f3be61e13ffb53c25d77532d179c29b4d0888665dd8d09a574f046febf2343f0 1757 Packages.bz2
+ b6b508f5518e6773cc3acda9bcd757436f5a3e9ebbc4134218548624aaf47264 1528 Packages.xz

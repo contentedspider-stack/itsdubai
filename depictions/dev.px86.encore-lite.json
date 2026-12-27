@@ -20,7 +20,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16."
+     "markdown": "Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\nThis version is for iOS 16. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later."
     },
     {
      "class": "DepictionSeparatorView"
@@ -32,7 +32,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "0.4.4+phone6+types16+setup12"
+     "text": "0.4.4+phone6+types17+setup12+one2+fix6"
     },
     {
      "class": "DepictionTableTextView",
@@ -42,12 +42,12 @@
     {
      "class": "DepictionTableTextView",
      "title": "Needs",
-     "text": "A rootless jailbreak on iOS 16, 17 or 18."
+     "text": "A rootless jailbreak on iOS 16. For iOS 17 and 18: version setup12."
     },
     {
      "class": "DepictionTableTextView",
      "title": "Tested on",
-     "text": "iOS 16.4.1, iOS 17.7"
+     "text": "iOS 16.0.3, iOS 16.1.1, iOS 16.4.1, iOS 16.5"
     },
     {
      "class": "DepictionTableTextView",
@@ -60,6 +60,14 @@
    "tabname": "Changes",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "fix6"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "For iOS 16 only. These apps open now: Costco, Target, ScreenKit, Doximity, EXPOSR, Creators and Curri Driver. Apps get ready faster after an update. Export Logs also takes the crash reports of apps you deleted."
+    },
     {
      "class": "DepictionHeaderView",
      "title": "setup11"
