@@ -1,0 +1,90 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#4c8dff",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Get and run apps that need a newer iOS, right on the iPhone. No Mac needed.\n\nOpen **Encore Lite** on the Home Screen and follow it: one free app from the App Store, your Apple account, then search for the app you want. Encore Lite downloads it, makes it fit this iOS, and opens it.\n\nNot every app works. When the newest version will not open, Encore Lite asks whether to look for an older one that does. Some apps can come with a tested, ad-hiding tweak.\n\nModified build of px86\u2019s Encore Lite (GPL-3.0). The Reynard helper installs with it, so Claude\u2019s pages open on older iOS."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Good to know"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "0.4.4+phone6+types16+setup12"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Made by",
+     "text": "itsdubai"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Needs",
+     "text": "A rootless jailbreak on iOS 16, 17 or 18."
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iOS 16.4.1, iOS 17.7"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Price",
+     "text": "Free"
+    }
+   ]
+  },
+  {
+   "tabname": "Changes",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "setup11"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Left out a Reddit tweak that changed your Reddit account."
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "setup10"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added tested tweaks for YouTube Music, TikTok and X."
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "setup9"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "First all-in-one build: setup, nine tested tweaks, and the Reynard helper for Claude pages."
+    }
+   ]
+  }
+ ]
+}
