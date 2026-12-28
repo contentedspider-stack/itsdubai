@@ -21,6 +21,30 @@ PKGS = {
         'known': 'While an iPhone pop-up is on the screen, the buttons do not react. Close the pop-up first.',
         'needs': 'A rootless jailbreak on iOS 15 or later.',
     },
+    'dev.itsdubai.encore-lite': {
+        'changes': [
+            ('next18', '**New name:** Encore Lite 26/27.\n\n**No Apple ID sign-in required anymore** in Encore Lite.\n\n**Apps come through your own App Store.** Encore Lite then makes them fit your iOS.\n\n'
+                       '**More apps stay open.**\n\n**An app closes?** Encore Lite can get its iOS 18 version instead.'),
+        ],
+        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.4.1', 'iOS 16.5'],
+        'about': ('**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n'
+                  '1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**'),
+        'pictures': [('encore/1.png', 'Search for an app and tap Get'), ('encore/2.png', 'Tap Get in the App Store, then come back'), ('encore/3.png', 'The app is ready')],
+        'known': ('**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n'
+                  '**iOS 17 is coming soon!** On iOS 17 or 18, stay on setup12 for now.'),
+        'help': [('Keep both switches ON', '**App Store compatibility.** Off: you cannot get apps that need a newer iOS.\n\n'
+                  '**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**.'),
+                 ('Tap an app on the Home tab', '**It Does Not Work Well:** gets its iOS 18 version. **Your data in it is lost.**\n\n'
+                  '**Reinstall Libraries:** repairs the app. Your data stays.\n\n'
+                  '**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open.'),
+                 ('Good to know', '**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n'
+                  '**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n'
+                  '**Apple ID?** Only an even older version, or an app with a tweak, asks for it.\n\n'
+                  '**Something wrong?** Troubleshooting, then **Export Logs**.\n\n'
+                  '**Not every app works.**')],
+        'credit': 'Encore Lite by px86 (GPL-3.0)',
+        'needs': 'A rootless jailbreak on iOS 16.',
+    },
     'dev.px86.encore-lite': {
         'changes': [
             ('fix6', 'For iOS 16 only. These apps open now: Costco, Target, ScreenKit, Doximity, EXPOSR, Creators and Curri Driver. Apps get ready faster after an update. '
@@ -37,7 +61,7 @@ PKGS = {
                   'Some apps can come with a tested, ad-hiding tweak.\n\n'
                   'Modified build of px86\u2019s Encore Lite (GPL-3.0). The Reynard helper installs with it, so Claude\u2019s pages open on older iOS.'),
         'known': ('Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\n'
-                  'This version is for iOS 16. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later.'),
+                  'On iOS 16, get **Encore Lite 26/27** instead: it replaces this one. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later.'),
         'needs': 'A rootless jailbreak on iOS 16. For iOS 17 and 18: version setup12.',
     },
 }
@@ -77,15 +101,23 @@ for title, h in (('MD5Sum', 'md5'), ('SHA256', 'sha256')):
 md = lambda s: {'class': 'DepictionMarkdownView', 'markdown': s}
 head = lambda s: {'class': 'DepictionHeaderView', 'title': s}
 row = lambda a, b: {'class': 'DepictionTableTextView', 'title': a, 'text': b}
+def pictures(info):
+    if not info.get('pictures'): return []
+    return [{'class': 'DepictionScreenshotsView', 'itemCornerRadius': 14, 'itemSize': '{120, 261}', 'screenshots': [{'url': f'{URL}/assets/{f}', 'accessibilityText': t} for f, t in info['pictures']]}]
 by_pkg = {d['Package']: d for d in entries}
 for pkg, info in PKGS.items():
     if pkg not in by_pkg: continue
     d = by_pkg[pkg]
     dep = {'class': 'DepictionTabView', 'minVersion': '0.1', 'tintColor': '#4c8dff', 'tabs': [
-        {'tabname': 'Details', 'class': 'DepictionStackView', 'views': [md(info['about']), {'class': 'DepictionSeparatorView'}, head('Good to know'), md(info['known']),
+        {'tabname': 'Details', 'class': 'DepictionStackView', 'views': [md(info['about']), *pictures(info), *(v for t, w in info.get('more', []) for v in ({'class': 'DepictionSeparatorView'}, head(t), md(w))), {'class': 'DepictionSeparatorView'}, head('Good to know'), md(info['known']),
             {'class': 'DepictionSeparatorView'}, head('Information'), row('Version', d['Version']), row('Made by', 'itsdubai'),
-            row('Needs', info['needs']), row('Tested on', ', '.join(info['tested'])), row('Price', 'Free')]},
+            row('Needs', info['needs']), row('Tested on', ', '.join(info['tested'])), row('Price', 'Free'), *([row('Based on', info['credit'])] if 'credit' in info else [])]},
         {'tabname': 'Changes', 'class': 'DepictionStackView', 'views': [v for ver, what in info['changes'] for v in (head(ver), md(what))]}]}
+    if 'help' in info:          # one short page, and what the buttons do in a tab of its own
+        line = {'class': 'DepictionSeparatorView'}
+        dep['tabs'] = [{'tabname': 'Details', 'class': 'DepictionStackView', 'views': [md(info['about']), *pictures(info), md(info['known']), line,
+                           row('Version', d['Version'].rsplit('+', 1)[1]), row('Needs', info['needs'].rstrip('.')), row('Based on', info['credit'])]},
+                       {'tabname': 'Help', 'class': 'DepictionStackView', 'views': [v for t, w in info['help'] for v in (head(t), md(w))]}, dep['tabs'][1]]
     (R / 'depictions' / f'{pkg}.json').write_text(json.dumps(dep, indent=1))
 
 # Homepage: one card per visible app

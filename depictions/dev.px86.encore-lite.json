@@ -20,7 +20,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\nThis version is for iOS 16. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later."
+     "markdown": "Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\nOn iOS 16, get **Encore Lite 26/27** instead: it replaces this one. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later."
     },
     {
      "class": "DepictionSeparatorView"

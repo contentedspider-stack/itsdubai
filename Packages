@@ -35,6 +35,33 @@ Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
 Depiction: https://contentedspider-stack.github.io/itsdubai/
 SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/com.crescentpane.crescent.json
 
+Package: dev.itsdubai.encore-lite
+Name: Encore Lite 26/27
+Version: 0.4.4+phone6+types17+setup12+one2+next18
+Architecture: iphoneos-arm64
+Section: Tweaks
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Author: px86
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl, uikittools, dev.encore.claude-reynard (>= 1.1)
+Replaces: dev.px86.encore-lite
+Breaks: dev.px86.encore-lite (>= 0.4.5)
+Description: Get and run apps that need a newer iOS, all on the iPhone.
+ After installing, open Encore Lite on the Home Screen and follow it: one free
+ app from the App Store, then search for the app you want. Get it in the App
+ Store, and Encore Lite makes it fit this iOS. No sign-in in Encore Lite, no Mac.
+ Not every app works. When the newest version does not open, Encore Lite asks
+ whether to look for an older one that does. Some apps can be had with a tweak.
+ Modified build of px86's Encore Lite 0.4.12 (GPL-3.0).
+Installed-Size: 61291
+Filename: debs/dev.itsdubai.encore-lite_0.4.4+phone6+types17+setup12+one2+next18_iphoneos-arm64.deb
+Size: 17998500
+MD5sum: afba039a1b83f03e3d11a6ceb5bae524
+SHA1: b6bf75151a97da877e8db88c4852b46452458c3d
+SHA256: 02a6baf57eff3f2cf68dccdf7e23955190ef7d0d7a217955968b53080f57e402
+Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
+Depiction: https://contentedspider-stack.github.io/itsdubai/
+SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/dev.itsdubai.encore-lite.json
+
 Package: dev.px86.encore-lite
 Name: Encore Lite
 Version: 0.4.4+phone6+types16+setup12

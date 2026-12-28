@@ -1,0 +1,102 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#4c8dff",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**"
+    },
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 14,
+     "itemSize": "{120, 261}",
+     "screenshots": [
+      {
+       "url": "https://contentedspider-stack.github.io/itsdubai/assets/encore/1.png",
+       "accessibilityText": "Search for an app and tap Get"
+      },
+      {
+       "url": "https://contentedspider-stack.github.io/itsdubai/assets/encore/2.png",
+       "accessibilityText": "Tap Get in the App Store, then come back"
+      },
+      {
+       "url": "https://contentedspider-stack.github.io/itsdubai/assets/encore/3.png",
+       "accessibilityText": "The app is ready"
+      }
+     ]
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n**iOS 17 is coming soon!** On iOS 17 or 18, stay on setup12 for now."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "next18"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Needs",
+     "text": "A rootless jailbreak on iOS 16"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Based on",
+     "text": "Encore Lite by px86 (GPL-3.0)"
+    }
+   ]
+  },
+  {
+   "tabname": "Help",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "Keep both switches ON"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**App Store compatibility.** Off: you cannot get apps that need a newer iOS.\n\n**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**."
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Tap an app on the Home tab"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**It Does Not Work Well:** gets its iOS 18 version. **Your data in it is lost.**\n\n**Reinstall Libraries:** repairs the app. Your data stays.\n\n**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open."
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Good to know"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n**Apple ID?** Only an even older version, or an app with a tweak, asks for it.\n\n**Something wrong?** Troubleshooting, then **Export Logs**.\n\n**Not every app works.**"
+    }
+   ]
+  },
+  {
+   "tabname": "Changes",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "next18"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**New name:** Encore Lite 26/27.\n\n**No Apple ID sign-in required anymore** in Encore Lite.\n\n**Apps come through your own App Store.** Encore Lite then makes them fit your iOS.\n\n**More apps stay open.**\n\n**An app closes?** Encore Lite can get its iOS 18 version instead."
+    }
+   ]
+  }
+ ]
+}
