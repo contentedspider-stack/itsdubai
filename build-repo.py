@@ -23,30 +23,36 @@ PKGS = {
     },
     'dev.itsdubai.encore-lite': {
         'changes': [
+            ('next30', '**iOS 17 works now too.**\n\n**Get the last version of an app for your iOS.** It comes through your own App Store.\n\n'
+                       '**Tweaks get the right app version by themselves.** You do not sign in to Apple in Encore Lite for that.\n\n'
+                       '**The switch has a new name:** Updates for newer iOS. Turn it off to keep an older version of an app.\n\n'
+                       '**Fixed:** a button that did nothing, and small errors in the app.'),
             ('next20', '**Another version for more apps.** Tap an app, then **It Does Not Work Well**. This is there for apps made for iOS 17 and 18 now too.\n\n'
                        '**Tweaks:** Encore Lite now tries your own App Store first for the version a tweak needs.\n\n**Both are new.** If one fails for you, tell us.'),
             ('next18', '**New name:** Encore Lite 26/27.\n\n**No Apple ID sign-in required anymore** in Encore Lite.\n\n**Apps come through your own App Store.** Encore Lite then makes them fit your iOS.\n\n'
                        '**More apps stay open.**\n\n**An app closes?** Encore Lite can get its iOS 18 version instead.'),
         ],
-        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.3.1', 'iOS 16.4.1', 'iOS 16.5'],
-        'about': ('**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n'
+        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.3.1', 'iOS 16.4.1', 'iOS 16.5', 'iOS 17.1.1'],
+        'about': ('**Run iOS 26 and 27 apps on iOS 16 and 17. iOS 18 is coming soon!** No Mac needed.\n\n'
                   '1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**\n\n'
+                  '**Tweaks, matched for you!** Some apps come with a tweak if you want. Encore Lite gets the right version of the app **and** the tweak by itself.\n\n'
                   '**First time?** Encore Lite asks you to get one small free app. Only once.'),
         'pictures': [('encore/1.png', 'Search for an app and tap Get'), ('encore/2.png', 'Tap Get in the App Store, then come back'), ('encore/3.png', 'The app is ready')],
         'known': ('**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n'
-                  '**iOS 17 is coming soon!** On iOS 17 or 18, stay on setup12 for now.'),
-        'help': [('Keep both switches ON', '**App Store compatibility.** Off: you cannot get apps that need a newer iOS.\n\n'
-                  '**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**.'),
+                  '**iOS 17 is new here.** Fewer apps open than on iOS 16, and some make the iPhone warm.\n\n**On iOS 18?** Stay on setup12 for now.'),
+        'help': [('The two switches', '**Updates for newer iOS.** On: the App Store also offers updates made for iOS 17 and 18. Off: only updates made for your iOS. You can still get newer apps in Encore Lite.\n\n'
+                  '**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**.\n\n**Both on is best.** Want to keep an older version of an app? Turn the first one off.'),
                  ('Tap an app on the Home tab', '**It Does Not Work Well:** gets another version. **Your data in it is lost.**\n\n'
                   '**Reinstall Libraries:** repairs the app. Your data stays.\n\n'
                   '**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open.'),
                  ('Good to know', '**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n'
+                  '**Adding a tweak?** Sign in to the app only after Encore Lite says that the tweak is on.\n\n'
                   '**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n'
                   '**Apple ID?** Only an even older version asks for it, or a tweak when the App Store way fails.\n\n'
                   '**Something wrong?** Troubleshooting, then **Export Logs**.\n\n'
                   '**Not every app works.**')],
         'credit': 'Encore Lite by px86 (GPL-3.0)',
-        'needs': 'A rootless jailbreak on iOS 16.',
+        'needs': 'A rootless jailbreak on iOS 16 or 17.',
     },
     'ai.akemi.appsyncunified': {
         'changes': [('116.0', 'The official file by Karen/あけみ, not changed.')],
@@ -74,7 +80,7 @@ PKGS = {
                   'Some apps can come with a tested, ad-hiding tweak.\n\n'
                   'Modified build of px86\u2019s Encore Lite (GPL-3.0). The Reynard helper installs with it, so Claude\u2019s pages open on older iOS.'),
         'known': ('Not every app can be made to fit. Some apps that need iOS 26 will not run on iOS 16.\n\n'
-                  'On iOS 16, get **Encore Lite 26/27** instead: it replaces this one. On iOS 17 or 18, stay on setup12, or choose setup12 under the older versions. A version for iOS 17 comes later.'),
+                  'On iOS 16 or 17, get **Encore Lite 26/27** instead: it replaces this one. On iOS 18, stay on setup12, or choose setup12 under the older versions.'),
         'needs': 'A rootless jailbreak on iOS 16. For iOS 17 and 18: version setup12.',
     },
 }

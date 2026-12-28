@@ -9,7 +9,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**\n\n**First time?** Encore Lite asks you to get one small free app. Only once."
+     "markdown": "**Run iOS 26 and 27 apps on iOS 16 and 17. iOS 18 is coming soon!** No Mac needed.\n\n1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**\n\n**Tweaks, matched for you!** Some apps come with a tweak if you want. Encore Lite gets the right version of the app **and** the tweak by itself.\n\n**First time?** Encore Lite asks you to get one small free app. Only once."
     },
     {
      "class": "DepictionScreenshotsView",
@@ -32,7 +32,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n**iOS 17 is coming soon!** On iOS 17 or 18, stay on setup12 for now."
+     "markdown": "**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n**iOS 17 is new here.** Fewer apps open than on iOS 16, and some make the iPhone warm.\n\n**On iOS 18?** Stay on setup12 for now."
     },
     {
      "class": "DepictionSeparatorView"
@@ -40,12 +40,12 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "next20"
+     "text": "next30"
     },
     {
      "class": "DepictionTableTextView",
      "title": "Needs",
-     "text": "A rootless jailbreak on iOS 16"
+     "text": "A rootless jailbreak on iOS 16 or 17"
     },
     {
      "class": "DepictionTableTextView",
@@ -60,11 +60,11 @@
    "views": [
     {
      "class": "DepictionHeaderView",
-     "title": "Keep both switches ON"
+     "title": "The two switches"
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**App Store compatibility.** Off: you cannot get apps that need a newer iOS.\n\n**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**."
+     "markdown": "**Updates for newer iOS.** On: the App Store also offers updates made for iOS 17 and 18. Off: only updates made for your iOS. You can still get newer apps in Encore Lite.\n\n**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**.\n\n**Both on is best.** Want to keep an older version of an app? Turn the first one off."
     },
     {
      "class": "DepictionHeaderView",
@@ -80,7 +80,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n**Apple ID?** Only an even older version asks for it, or a tweak when the App Store way fails.\n\n**Something wrong?** Troubleshooting, then **Export Logs**.\n\n**Not every app works.**"
+     "markdown": "**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n**Adding a tweak?** Sign in to the app only after Encore Lite says that the tweak is on.\n\n**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n**Apple ID?** Only an even older version asks for it, or a tweak when the App Store way fails.\n\n**Something wrong?** Troubleshooting, then **Export Logs**.\n\n**Not every app works.**"
     }
    ]
   },
@@ -88,6 +88,14 @@
    "tabname": "Changes",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "next30"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**iOS 17 works now too.**\n\n**Get the last version of an app for your iOS.** It comes through your own App Store.\n\n**Tweaks get the right app version by themselves.** You do not sign in to Apple in Encore Lite for that.\n\n**The switch has a new name:** Updates for newer iOS. Turn it off to keep an older version of an app.\n\n**Fixed:** a button that did nothing, and small errors in the app."
+    },
     {
      "class": "DepictionHeaderView",
      "title": "next20"

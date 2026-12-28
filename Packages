@@ -60,12 +60,12 @@ SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/com.
 
 Package: dev.itsdubai.encore-lite
 Name: Encore Lite 26/27
-Version: 0.4.4+phone6+types17+setup12+one2+next20
+Version: 0.4.4+phone6+types17+setup12+one2+next30
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
 Author: px86
-Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl, uikittools, dev.encore.claude-reynard (>= 1.1)
+Depends: firmware (>= 16.0), firmware (<< 18.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl, uikittools, dev.encore.claude-reynard (>= 1.1)
 Replaces: dev.px86.encore-lite
 Breaks: dev.px86.encore-lite (>= 0.4.5)
 Description: Get and run apps that need a newer iOS, all on the iPhone.
@@ -74,11 +74,11 @@ Description: Get and run apps that need a newer iOS, all on the iPhone.
  free app. Not every app works.
  Modified build of px86's Encore Lite 0.4.12 (GPL-3.0).
 Installed-Size: 61291
-Filename: debs/dev.itsdubai.encore-lite_0.4.4+phone6+types17+setup12+one2+next20_iphoneos-arm64.deb
-Size: 17998752
-MD5sum: 0dd2ff3edfd39d32666b64d8b213f402
-SHA1: 9356656c08206429c6dbb4fb766992fcc59b55f1
-SHA256: 31ae6540e2f5b2da873e4b9dc96ba52ffd040d0d7b6d2798ffc9b490ab106f3e
+Filename: debs/dev.itsdubai.encore-lite_0.4.4+phone6+types17+setup12+one2+next30_iphoneos-arm64.deb
+Size: 18000328
+MD5sum: d6af97f6334d61ea227bff232e97b4c9
+SHA1: c58bdcb678aba9dc2434a5ea46f236c99de24d35
+SHA256: ab7370f69f89727fff388159b233e62035b350a49767f0ad4f3ed748e33510d2
 Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
 Depiction: https://contentedspider-stack.github.io/itsdubai/
 SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/dev.itsdubai.encore-lite.json
