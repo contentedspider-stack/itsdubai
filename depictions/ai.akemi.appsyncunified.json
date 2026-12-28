@@ -1,0 +1,79 @@
+{
+ "class": "DepictionTabView",
+ "minVersion": "0.1",
+ "tintColor": "#4c8dff",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Encore Lite 26/27 needs this. It installs by itself when you get Encore Lite.\n\nMade by Karen/\u3042\u3051\u307f and Linus Yang. This is their official file, not changed.\n\n[Source code](https://github.com/akemin-dayo/AppSync/tree/116.0)"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Good to know"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Problems with Encore Lite? Tell us, not the makers of AppSync Unified."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version",
+     "text": "116.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Made by",
+     "text": "itsdubai"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Needs",
+     "text": "A rootless jailbreak on iOS 15 or later."
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Tested on",
+     "text": "iOS 16.0.3, iOS 16.1.1, iOS 16.4.1, iOS 16.5"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Price",
+     "text": "Free"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Based on",
+     "text": "AppSync Unified by Karen/\u3042\u3051\u307f and Linus Yang (GPL-3.0)"
+    }
+   ]
+  },
+  {
+   "tabname": "Changes",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "116.0"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The official file by Karen/\u3042\u3051\u307f, not changed."
+    }
+   ]
+  }
+ ]
+}

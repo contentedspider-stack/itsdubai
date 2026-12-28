@@ -23,27 +23,40 @@ PKGS = {
     },
     'dev.itsdubai.encore-lite': {
         'changes': [
+            ('next20', '**Another version for more apps.** Tap an app, then **It Does Not Work Well**. This is there for apps made for iOS 17 and 18 now too.\n\n'
+                       '**Tweaks:** Encore Lite now tries your own App Store first for the version a tweak needs.\n\n**Both are new.** If one fails for you, tell us.'),
             ('next18', '**New name:** Encore Lite 26/27.\n\n**No Apple ID sign-in required anymore** in Encore Lite.\n\n**Apps come through your own App Store.** Encore Lite then makes them fit your iOS.\n\n'
                        '**More apps stay open.**\n\n**An app closes?** Encore Lite can get its iOS 18 version instead.'),
         ],
-        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.4.1', 'iOS 16.5'],
+        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.3.1', 'iOS 16.4.1', 'iOS 16.5'],
         'about': ('**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n'
-                  '1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**'),
+                  '1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**\n\n'
+                  '**First time?** Encore Lite asks you to get one small free app. Only once.'),
         'pictures': [('encore/1.png', 'Search for an app and tap Get'), ('encore/2.png', 'Tap Get in the App Store, then come back'), ('encore/3.png', 'The app is ready')],
         'known': ('**App closes?** Tap it on the Home tab, then **It Does Not Work Well**. You lose your data in that app.\n\n'
                   '**iOS 17 is coming soon!** On iOS 17 or 18, stay on setup12 for now.'),
         'help': [('Keep both switches ON', '**App Store compatibility.** Off: you cannot get apps that need a newer iOS.\n\n'
                   '**Update patches automatically.** Off: after an update, tap each app, then **Update Patch**.'),
-                 ('Tap an app on the Home tab', '**It Does Not Work Well:** gets its iOS 18 version. **Your data in it is lost.**\n\n'
+                 ('Tap an app on the Home tab', '**It Does Not Work Well:** gets another version. **Your data in it is lost.**\n\n'
                   '**Reinstall Libraries:** repairs the app. Your data stays.\n\n'
                   '**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open.'),
                  ('Good to know', '**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n'
                   '**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n'
-                  '**Apple ID?** Only an even older version, or an app with a tweak, asks for it.\n\n'
+                  '**Apple ID?** Only an even older version asks for it, or a tweak when the App Store way fails.\n\n'
                   '**Something wrong?** Troubleshooting, then **Export Logs**.\n\n'
                   '**Not every app works.**')],
         'credit': 'Encore Lite by px86 (GPL-3.0)',
         'needs': 'A rootless jailbreak on iOS 16.',
+    },
+    'ai.akemi.appsyncunified': {
+        'changes': [('116.0', 'The official file by Karen/あけみ, not changed.')],
+        'tested': ['iOS 16.0.3', 'iOS 16.1.1', 'iOS 16.4.1', 'iOS 16.5'],
+        'about': ('Encore Lite 26/27 needs this. It installs by itself when you get Encore Lite.\n\n'
+                  'Made by Karen/あけみ and Linus Yang. This is their official file, not changed.\n\n'
+                  '[Source code](https://github.com/akemin-dayo/AppSync/tree/116.0)'),
+        'known': 'Problems with Encore Lite? Tell us, not the makers of AppSync Unified.',
+        'needs': 'A rootless jailbreak on iOS 15 or later.',
+        'credit': 'AppSync Unified by Karen/あけみ and Linus Yang (GPL-3.0)',
     },
     'dev.px86.encore-lite': {
         'changes': [

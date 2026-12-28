@@ -9,7 +9,7 @@
    "views": [
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**"
+     "markdown": "**Run iOS 26 and 27 apps on iOS 16. No Mac needed.**\n\n1. **Search** for an app in Encore Lite.\n2. Tap **Get** in the App Store.\n3. Go back to Encore Lite. **Done!**\n\n**First time?** Encore Lite asks you to get one small free app. Only once."
     },
     {
      "class": "DepictionScreenshotsView",
@@ -40,7 +40,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "next18"
+     "text": "next20"
     },
     {
      "class": "DepictionTableTextView",
@@ -72,7 +72,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**It Does Not Work Well:** gets its iOS 18 version. **Your data in it is lost.**\n\n**Reinstall Libraries:** repairs the app. Your data stays.\n\n**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open."
+     "markdown": "**It Does Not Work Well:** gets another version. **Your data in it is lost.**\n\n**Reinstall Libraries:** repairs the app. Your data stays.\n\n**Restore App Store Version:** undoes what Encore Lite changed. Your data stays, but the app may not open."
     },
     {
      "class": "DepictionHeaderView",
@@ -80,7 +80,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n**Apple ID?** Only an even older version, or an app with a tweak, asks for it.\n\n**Something wrong?** Troubleshooting, then **Export Logs**.\n\n**Not every app works.**"
+     "markdown": "**\u201cOlder version\u201d pops up?** Tap **Cancel**, unless Encore Lite says **Download**.\n\n**Claude\u2019s artifact pages** that do not work on older iOS open in the **Reynard** app by themselves. You need that app.\n\n**Apple ID?** Only an even older version asks for it, or a tweak when the App Store way fails.\n\n**Something wrong?** Troubleshooting, then **Export Logs**.\n\n**Not every app works.**"
     }
    ]
   },
@@ -88,6 +88,14 @@
    "tabname": "Changes",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "next20"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "**Another version for more apps.** Tap an app, then **It Does Not Work Well**. This is there for apps made for iOS 17 and 18 now too.\n\n**Tweaks:** Encore Lite now tries your own App Store first for the version a tweak needs.\n\n**Both are new.** If one fails for you, tell us."
+    },
     {
      "class": "DepictionHeaderView",
      "title": "next18"

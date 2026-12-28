@@ -1,3 +1,26 @@
+Package: ai.akemi.appsyncunified
+Name: AppSync Unified
+Version: 116.0
+Architecture: iphoneos-arm64
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Depiction: https://contentedspider-stack.github.io/itsdubai/
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Homepage: https://cydia.akemi.ai/
+Provides: appsync, net.angelxwind.appsyncunified
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Section: Tweaks
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+Installed-Size: 668
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64.deb
+Size: 49472
+MD5sum: d6a31911e878b83e47c6525fa29ecef1
+SHA1: d00d2667c0d5421dddfc70a2734f1d63b972a535
+SHA256: 2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382
+Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
+SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/ai.akemi.appsyncunified.json
+
 Package: dev.encore.claude-reynard
 Name: Claude pages in Reynard
 Version: 1.1
@@ -37,7 +60,7 @@ SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/com.
 
 Package: dev.itsdubai.encore-lite
 Name: Encore Lite 26/27
-Version: 0.4.4+phone6+types17+setup12+one2+next18
+Version: 0.4.4+phone6+types17+setup12+one2+next20
 Architecture: iphoneos-arm64
 Section: Tweaks
 Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
@@ -46,18 +69,16 @@ Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunifie
 Replaces: dev.px86.encore-lite
 Breaks: dev.px86.encore-lite (>= 0.4.5)
 Description: Get and run apps that need a newer iOS, all on the iPhone.
- After installing, open Encore Lite on the Home Screen and follow it: one free
- app from the App Store, then search for the app you want. Get it in the App
- Store, and Encore Lite makes it fit this iOS. No sign-in in Encore Lite, no Mac.
- Not every app works. When the newest version does not open, Encore Lite asks
- whether to look for an older one that does. Some apps can be had with a tweak.
+ Search for an app in Encore Lite, tap Get in the App Store, and go back.
+ Encore Lite makes it fit. No Mac needed. The first time it asks for one small
+ free app. Not every app works.
  Modified build of px86's Encore Lite 0.4.12 (GPL-3.0).
 Installed-Size: 61291
-Filename: debs/dev.itsdubai.encore-lite_0.4.4+phone6+types17+setup12+one2+next18_iphoneos-arm64.deb
-Size: 17998500
-MD5sum: afba039a1b83f03e3d11a6ceb5bae524
-SHA1: b6bf75151a97da877e8db88c4852b46452458c3d
-SHA256: 02a6baf57eff3f2cf68dccdf7e23955190ef7d0d7a217955968b53080f57e402
+Filename: debs/dev.itsdubai.encore-lite_0.4.4+phone6+types17+setup12+one2+next20_iphoneos-arm64.deb
+Size: 17998752
+MD5sum: 0dd2ff3edfd39d32666b64d8b213f402
+SHA1: 9356656c08206429c6dbb4fb766992fcc59b55f1
+SHA256: 31ae6540e2f5b2da873e4b9dc96ba52ffd040d0d7b6d2798ffc9b490ab106f3e
 Icon: https://contentedspider-stack.github.io/itsdubai/assets/icon.png
 Depiction: https://contentedspider-stack.github.io/itsdubai/
 SileoDepiction: https://contentedspider-stack.github.io/itsdubai/depictions/dev.itsdubai.encore-lite.json
